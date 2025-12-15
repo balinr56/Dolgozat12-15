@@ -7,5 +7,23 @@ table, th, td {
 }
 
 .even {
-    background-color: lightgrey;
+    background-color: lightgreen;
+}
+.prime {
+    color: magenta;
+    font-weight: bold;
+}
+.min{
+    background-color: green;
+    font-weight: bold;
+    color: white;
+}
+.max{
+    background-color: red;
+    font-weight: bold;
+    color: white;
+}
+.most{
+    background-color: blue;
+    color: white;
 }

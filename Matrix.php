@@ -43,5 +43,31 @@ class Matrix
 
         return $result;
     }
+     function getRowStatsTable(array $arr): array
+    {
+        $result = [];
+        foreach ($arr as $i => $row) {
+            $min = min($row);
+            $max = max($row);
+
+            $primeSum = 0;
+            $rowSum = 0;
+            foreach ($row as $value) {
+                $rowSum += $value;
+                if (Helper::isPrime($value)) {
+                    $primeSum += $value;
+                }
+            }
+
+            $result[$i] = [
+                'min' => $min,
+                'max' => $max,
+                'sum' => $rowSum,
+                'primeSum' => $primeSum
+            ];
+        }
+
+        return $result;
+    }
 
 }
